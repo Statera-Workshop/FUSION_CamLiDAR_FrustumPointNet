@@ -1,0 +1,17 @@
+{
+ "name": "fru4_f_pointnet",
+ "group": "P4_FRUSTUM",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the median of the frustum points",
+ "metric": "val objects with centre error < 0.5 m (class mean, given 2D boxes)",
+ "value": 0.8562,
+ "chance": 0.3888,
+ "first10_loss": 2.77014,
+ "last10_loss": 0.68019,
+ "gpu_h": 0.024,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-29 08:19",
+ "notes": "Frustum PointNets v1 (Qi et al. 2018): points of the 2D box rotated to its axis, instance segmentation, T-Net centre, amodal box with heading bins and class size residuals; class values [0.745, 0.894, 0.93], reference [0.064, 0.625, 0.477]; median heading error 3.8 deg (modulo 180); 12885 train / 3593 val objects, 12000 steps, batch 64; peak VRAM 1.7 GiB; seed 777"
+}
